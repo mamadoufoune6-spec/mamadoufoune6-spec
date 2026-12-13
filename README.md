@@ -27,7 +27,38 @@ A preliminary investigation of scientific quantities that can differ between
 states with identical observations. The report examines finite perturbations,
 nullspace geometry and linear-fractional functionals. [Preliminary technical report (PDF)](https://github.com/mamadoufoune6-spec/inverse-problems-functional-ambiguity/blob/main/scientific_functional_ambiguity_technical_report.pdf), September 2026.
 
-## Selected PyTorch projects
+## Language models and discrete representations
+
+### [Discrete Text Representations: BPE, VQ-VAE and RVQ-VAE](https://github.com/mamadoufoune6-spec/Discrete-Text-Representations)
+
+PyTorch implementations of vector and residual vector quantization, with
+controlled one-, two- and three-codebook comparisons on WikiText-2. Includes
+analytical gradient checks, codebook-usage diagnostics, reconstruction curves
+and representation-cost analysis. The three-stage model achieved **87.04%
+validation token reconstruction accuracy**; this is non-contextual reconstruction,
+with no demonstrated compression advantage.
+
+### [BPE Autoregressive Transformer](https://github.com/mamadoufoune6-spec/BPE-Autoregressive-Transformer)
+
+A decoder-only language model with a 32,000-token BPE vocabulary, causal
+multi-head attention, rotary positional embeddings and a next-token training
+pipeline. Includes validation-based checkpoint selection, training curves and
+documented experiments on learning rate, model depth and embedding tying.
+
+### [BPE Tokenizer](https://github.com/mamadoufoune6-spec/BPE-Tokenizer)
+
+A standalone Python implementation of weighted pair counting and greedy BPE
+merges, alongside a Hugging Face native training alternative. Includes
+encoder/decoder integration, a saved 32,000-entry vocabulary and checks against
+the original learning implementation.
+
+### [Character-Level Transformer on Tiny Shakespeare](https://github.com/mamadoufoune6-spec/tiny-shakespeare-transformer)
+
+An earlier decoder-only Transformer implementation with learning-rate and
+context-length experiments. Best validation cross-entropy improved from
+**2.229 to 1.603 nats per character**; held-out test evaluation remains pending.
+
+## Earlier PyTorch projects
 
 - **[CIFAR-10 CNN](https://github.com/mamadoufoune6-spec/cifar10-cnn-pytorch)** — reproducible training, validation-based checkpoint selection and held-out evaluation.
 - **[KMNIST MLP](https://github.com/mamadoufoune6-spec/kmnist-mlp-pytorch)** — multilayer classification, seeded splits and evaluation diagnostics.
@@ -38,3 +69,4 @@ AI-assisted engineering; no tuned-benchmark or research-novelty claim.
 Python · NumPy · SciPy · pandas · PyTorch · Scientific computing
 
 **Contact:** [Lancaster University email](mailto:F.barry@lancaster.ac.uk)
+
