@@ -3,9 +3,7 @@
 **BSc Mathematics with Statistics · Lancaster University**<br>
 Predicted First-Class Honours · Expected graduation July 2027
 
-Interested in Bayesian inference, inverse problems and how autonomous systems
-choose actions under uncertainty, particularly belief-space planning, active
-sensing and dual control.
+Interested in fundamental machine learning, natural language processing and representation learning, particularly discrete latent representations and alternatives to autoregressive generation. My broader research interests include Bayesian inference, inverse problems, decision-making under uncertainty and AI for scientific discovery.
 
 ## Research projects
 
@@ -69,4 +67,5 @@ AI-assisted engineering; no tuned-benchmark or research-novelty claim.
 Python · NumPy · SciPy · pandas · PyTorch · Scientific computing
 
 **Contact:** [Lancaster University email](mailto:F.barry@lancaster.ac.uk)
+
 
